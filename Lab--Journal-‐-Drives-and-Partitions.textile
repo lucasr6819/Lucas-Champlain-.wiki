@@ -40,3 +40,17 @@ a. Stage 1: Verification and repair of errors within the file system's metadata.
 b. Stage 2: Validation of each file record segment.
 c. Stage 3: Verification of free space.
 In conclusion, this lab provided a valuable opportunity to navigate critical tools for drive management and troubleshooting within the Windows operating system. It underscored the significance of proper drive configuration and maintenance in ensuring system stability and data integrity.
+
+File System: A file system is a structured method of organizing and storing data on a computer's storage devices, defining how data is named, accessed, and stored in files and directories.
+
+Physical Disk: A physical disk refers to the actual hardware storage device within a computer, such as a hard disk drive (HDD) or solid-state drive (SSD), where data is physically written and stored on magnetic or electronic media.
+
+Volume: A volume is a logical storage unit created within a physical disk that is typically treated as a separate entity, allowing for the organization and management of data independently. Volumes can span one or more partitions on a disk.
+
+Partition: A partition is a designated, isolated portion of a physical disk, often created to segment and manage storage space efficiently, with each partition functioning as a separate storage unit that can be formatted with its own file system and used for specific purposes.
+
+
+
+
+
+
