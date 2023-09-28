@@ -1,0 +1,42 @@
+Identified two physical disks within the VM:
+
+Disk 0: Capacity 100 GB
+Disk 1: Capacity 50 GB
+Observed three partitions across these disks, each with specific capacities:
+
+Partition 1 on Disk 0: 80 GB
+Partition 2 on Disk 0: 20 GB
+Partition 1 on Disk 1: 50 GB
+Two drive letters, C and D, were in use. Details for these drive letters:
+
+Drive Letter C:
+File System: NTFS
+Capacity: 80 GB
+Status: Healthy (Boot, Page File, Crash Dump, Primary Partition)
+Drive Letter D:
+File System: NTFS
+Capacity: 20 GB
+Status: Healthy (Primary Partition)
+Both drives (C and D) employed the NTFS file system.
+
+Part 2 - Examining Volumes, Partitions, and Disks with DISKPART
+In the following segment, we utilized the DISKPART command-line tool to extract additional insights regarding storage in the Windows 10 VM.
+
+Executing the list disk command generated a catalog of disks, affirming the presence of Disk 0 (100 GB) and Disk 1 (50 GB).
+
+The list volume command provided an encompassing overview of volumes, including Volume, Drive Letter, Drive Label, File System, Type, Size, and Status.
+
+Notably, Volume 1 was attributed to the C drive.
+
+Evaluation of the output did not categorize Disk 0 as a boot disk.
+
+The Allocation Unit Size (block size) for the file system on the C drive was identified as 4096 bytes (4 KB), with support for Allocation Unit Sizes ranging from 512 bytes to 4096 bytes.
+
+Part 3 - Checking Disks for Problems - CHKDSK
+In the final segment of the lab, emphasis was placed on the utilization of CHKDSK to detect and resolve issues within the file system and volumes on a drive.
+
+CHKDSK was revealed to operate across three stages:
+a. Stage 1: Verification and repair of errors within the file system's metadata.
+b. Stage 2: Validation of each file record segment.
+c. Stage 3: Verification of free space.
+In conclusion, this lab provided a valuable opportunity to navigate critical tools for drive management and troubleshooting within the Windows operating system. It underscored the significance of proper drive configuration and maintenance in ensuring system stability and data integrity.
